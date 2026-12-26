@@ -1,4 +1,4 @@
-using BankSystemApi.Data;
+﻿using BankSystemApi.Data;
 using BankSystemApi.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
@@ -40,7 +40,7 @@ builder.Services.AddCors(o => o.AddPolicy("app", p => p.AllowAnyOrigin().AllowAn
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
 {
-    c.SwaggerDoc("v1", new OpenApiInfo { Title = "Bank System API", Version = "v1" });
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "Bank System API", Version = "v1", Description = "Demo account: youssefelalfiy1@gmail.com / 123456, second account to try transfers: test@bank.com / 123456. Log in from /api/auth/login, then press Authorize and paste the token." });
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Type = SecuritySchemeType.Http,
